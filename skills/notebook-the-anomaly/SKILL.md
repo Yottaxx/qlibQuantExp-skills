@@ -1,7 +1,7 @@
 ---
 name: qx-notebook-the-anomaly
 description: Use daily-or-weekly when there is a SURPRISE in data, training, diagnostics, or literature — anything that does not fit the current model. Anomalies not written down within 48 hours are usually lost. Records a dated narrative entry; what was expected, what happened, three candidate explanations, what to try next. Vertical-line markup when an entry graduates into a paper or proposal (Faraday convention). Keep this empirical-speculation notebook STRICTLY separate from factual records; tracked facts (commit/sweep/IC) go to qx-research-ledger. For testable formulations use qx-forge-a-sharp-falsifier. For cross-field hypotheses use qx-transpose-from-another-field. Triggers; "huh, that's weird", "didn't expect Y", "IC dropped in 2018Q3", any unexpected result.
-license: Internal
+license: MIT
 ---
 
 # Notebook the Anomaly

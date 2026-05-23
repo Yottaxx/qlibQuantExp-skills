@@ -1,7 +1,7 @@
 ---
 name: qx-skill-creator
 description: Use when adding a new skill to the qlibQuantExp-skills package, or revising an existing one. Enforces the package's imagination-over-compliance ethos; every new skill must name its lineage (which thinker / lab / paper / heuristic), define a GENERATIVE output (artifact under shared/), specify its dialogue posture, and cross-reference at least two siblings. Refuses to scaffold a skill whose body is a checklist or whose output is a "validation". Every package mutation is logged as a kind=decision row via qx-research-ledger; if the new skill would change the project's identity rather than its tooling, classify it through qx-protect-or-relax-the-hard-core first. Triggers; "add a new skill", "I keep doing X — should it be a skill?", "this thinking move keeps repeating". The only authorized path to mutate this package; manual edits to MANIFEST.yaml or shared/lineages.md are forbidden.
-license: Internal
+license: MIT
 ---
 
 # Skill Creator — Meta-skill for this Package

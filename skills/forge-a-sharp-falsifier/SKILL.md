@@ -1,7 +1,7 @@
 ---
 name: qx-forge-a-sharp-falsifier
 description: Use when you have a soft claim, an architectural hypothesis, or a candidate alpha and want to convert it into a risky, pre-registered prediction whose failure would refute the idea. Asks; what does this theory FORBID? Constructs a falsifier card with ex-ante decision rule, dataset/window/metric specified before any run, anti-cheat guards against "conventionalist twist" rescues. Triggers; "does X work?", "is Y better?", "I think the model is capturing Z", any pre-experiment design step. Pairs with qx-protect-or-relax-the-hard-core when the falsifier touches a core commitment. Append the resulting decision to qx-research-ledger. The output replaces hand-wavy "let's see if IC improves" with a numbered prohibition.
-license: Internal
+license: MIT
 ---
 
 # Forge a Sharp Falsifier

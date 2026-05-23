@@ -3,6 +3,8 @@ package: qlibQuantExp-skills
 description: Imagination-driven scientific-research skills for the RST-MoE quant project
 maintained_by: yotta
 last_updated: 2026-05-22
+license: MIT
+repository: https://github.com/Yottaxx/qlibQuantExp-skills
 
 skills:
   - name: qx-transpose-from-another-field
